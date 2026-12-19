@@ -170,7 +170,7 @@ img {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px;
+  grid-template-columns: minmax(0, 1fr) 200px;
   gap: 2.5rem;
   align-items: start;
   padding: 4.25rem 0 3.25rem;
