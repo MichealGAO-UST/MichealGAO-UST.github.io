@@ -146,6 +146,26 @@ img {
   border-bottom-color: var(--accent);
 }
 
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  min-width: 0;
+}
+
+.hkust-logo {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  line-height: 0;
+}
+
+.hkust-logo img {
+  display: block;
+  width: auto;
+  height: 38px;
+}
+
 /* ---------- Hero ---------- */
 
 .hero {
