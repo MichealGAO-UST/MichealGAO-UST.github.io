@@ -343,8 +343,8 @@ img {
   display: block;
   flex: none;
   width: auto;
-  height: 40px;
-  margin-top: 0.1rem;
+  height: 112px;
+  margin-top: -1.6rem;
 }
 
 .timeline-detail {
@@ -692,6 +692,11 @@ img {
 
   .timeline-item::before {
     left: -1.1rem;
+  }
+
+  .edu-logo {
+    height: 64px;
+    margin-top: 0;
   }
 }
 
