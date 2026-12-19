@@ -327,23 +327,24 @@ img {
   color: #3b3b3b;
 }
 
-.timeline-org-row {
+.edu-item {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 1rem;
-  margin: 0 0 0.3rem;
+  gap: 1.25rem;
 }
 
-.timeline-org-row .timeline-org {
-  margin: 0;
+.edu-body {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .edu-logo {
   display: block;
   flex: none;
   width: auto;
-  height: 36px;
+  height: 40px;
+  margin-top: 0.1rem;
 }
 
 .timeline-detail {
