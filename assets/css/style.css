@@ -327,6 +327,25 @@ img {
   color: #3b3b3b;
 }
 
+.timeline-org-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 0.3rem;
+}
+
+.timeline-org-row .timeline-org {
+  margin: 0;
+}
+
+.edu-logo {
+  display: block;
+  flex: none;
+  width: auto;
+  height: 36px;
+}
+
 .timeline-detail {
   margin: 0;
   font-size: 0.94rem;
