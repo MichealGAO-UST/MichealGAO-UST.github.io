@@ -169,8 +169,30 @@ img {
 /* ---------- Hero ---------- */
 
 .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  gap: 2.5rem;
+  align-items: start;
   padding: 4.25rem 0 3.25rem;
   scroll-margin-top: 4.5rem;
+}
+
+.hero-text {
+  min-width: 0;
+}
+
+.hero-photo {
+  margin: 0;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--line);
 }
 
 .eyebrow,
@@ -672,7 +694,15 @@ img {
   }
 
   .hero {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
     padding: 3rem 0 2.5rem;
+  }
+
+  .hero-photo {
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
   }
 
   .section {
