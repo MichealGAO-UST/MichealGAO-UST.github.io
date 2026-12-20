@@ -65,11 +65,18 @@
     showCoverageOnHover: false,
     spiderfyOnMaxZoom: false,
     iconCreateFunction: function (cluster) {
+      var svg =
+        '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+        '<path d="M6.5 22V2.5" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>' +
+        '<path d="M7.5 3.2h12.6l-3.2 4.3 3.2 4.3H7.5z" fill="#d92b2b"/>' +
+        '<text x="13.8" y="9.8" text-anchor="middle" fill="#fff" font-size="6.2" font-weight="700" font-family="Inter, Arial, sans-serif">' +
+        cluster.getChildCount() +
+        "</text></svg>";
       return L.divIcon({
         className: "flag-cluster",
-        html: '<span class="cluster-badge">' + cluster.getChildCount() + "</span>",
-        iconSize: [36, 36],
-        iconAnchor: [18, 18]
+        html: svg,
+        iconSize: [34, 34],
+        iconAnchor: [9.2, 31.2]
       });
     }
   });
