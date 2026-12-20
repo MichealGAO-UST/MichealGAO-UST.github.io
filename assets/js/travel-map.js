@@ -33,6 +33,7 @@
     { name: "Hong Kong", lat: 22.3193, lng: 114.1694 },
     { name: "Taipei", lat: 25.033, lng: 121.5654 },
     { name: "San Francisco", lat: 37.7749, lng: -122.4194 },
+    { name: "Berkeley", lat: 37.8715, lng: -122.273 },
     { name: "Chicago", lat: 41.8781, lng: -87.6298 },
     { name: "West Lafayette", lat: 40.4259, lng: -86.9081 },
     { name: "Las Vegas", lat: 36.1699, lng: -115.1398 },
