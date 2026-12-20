@@ -1,5 +1,5 @@
 /* Interactive world map of visited places (Leaflet + MarkerCluster).
-   Tiles: CARTO Positron (OpenStreetMap data). */
+   Tiles: OpenStreetMap standard tiles (grayscaled with CSS to match the page). */
 (function () {
   "use strict";
 
@@ -45,11 +45,10 @@
     worldCopyJump: true
   });
 
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png", {
-    subdomains: "abcd",
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution:
-      '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'
+      '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
   }).addTo(map);
 
   var flagIcon = L.divIcon({

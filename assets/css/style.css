@@ -597,6 +597,11 @@ img {
   color: var(--ink);
 }
 
+/* Soften the standard OSM tiles to fit the minimal page style */
+.travel-map .leaflet-tile {
+  filter: grayscale(1) contrast(0.88) brightness(1.06);
+}
+
 /* Red flag markers */
 
 .flag-marker {
