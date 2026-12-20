@@ -17,7 +17,7 @@
     { name: "Taizhou", lat: 32.4558, lng: 119.9152 },
     { name: "Shanghai", lat: 31.2304, lng: 121.4737 },
     { name: "Beijing", lat: 39.9042, lng: 116.4074 },
-    { name: "Lanzhou, Gansu", lat: 36.0611, lng: 103.8343 },
+    { name: "Gansu", lat: 36.0611, lng: 103.8343 },
     { name: "Qingdao", lat: 36.0671, lng: 120.3826 },
     { name: "Hong Kong", lat: 22.3193, lng: 114.1694 },
     { name: "Taipei", lat: 25.033, lng: 121.5654 },
