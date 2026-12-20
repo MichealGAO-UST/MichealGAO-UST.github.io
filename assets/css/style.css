@@ -646,14 +646,31 @@ img {
   display: none;
 }
 
-/* Place chips */
+/* Place chips, grouped by continent */
+
+.place-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.1rem 2rem;
+  margin-top: 1.25rem;
+}
+
+.place-group-title {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 0.55rem;
+}
 
 .place-list {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  margin: 1.1rem 0 0;
+  margin: 0;
   padding: 0;
 }
 

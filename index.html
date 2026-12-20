@@ -17,7 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="assets/vendor/leaflet/MarkerCluster.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
   <script defer src="assets/js/main.js?v=2"></script>
 </head>
 <body>
@@ -251,27 +251,37 @@
     <!-- ===== Places ===== -->
     <section id="places" class="section section-map" aria-labelledby="places-title">
       <p class="section-eyebrow">Travel</p>
-      <h2 id="places-title">Places I've Been</h2>
+      <h2 id="places-title">读万卷书，行万里路</h2>
       <p>Some of the places I have lived, studied, or traveled in. Zoom in to see individual cities.</p>
       <div id="travel-map" class="travel-map" role="region" aria-label="World map with red flags marking places I have visited"></div>
-      <ul class="place-list" aria-label="Visited places">
-        <li>Wuxi</li>
-        <li>Yangzhou</li>
-        <li>Nanjing</li>
-        <li>Suzhou</li>
-        <li>Taizhou</li>
-        <li>Shanghai</li>
-        <li>Beijing</li>
-        <li>Gansu</li>
-        <li>Qingdao</li>
-        <li>Hong Kong</li>
-        <li>Taipei</li>
-        <li>San Francisco</li>
-        <li>Chicago</li>
-        <li>West Lafayette</li>
-        <li>Las Vegas</li>
-        <li>Los Angeles</li>
-      </ul>
+      <div class="place-groups">
+        <div class="place-group">
+          <h3 class="place-group-title">Asia</h3>
+          <ul class="place-list" aria-label="Places in Asia">
+            <li>Wuxi</li>
+            <li>Yangzhou</li>
+            <li>Nanjing</li>
+            <li>Suzhou</li>
+            <li>Taizhou</li>
+            <li>Shanghai</li>
+            <li>Beijing</li>
+            <li>Gansu</li>
+            <li>Qingdao</li>
+            <li>Hong Kong</li>
+            <li>Taipei</li>
+          </ul>
+        </div>
+        <div class="place-group">
+          <h3 class="place-group-title">North America</h3>
+          <ul class="place-list" aria-label="Places in North America">
+            <li>San Francisco</li>
+            <li>Chicago</li>
+            <li>West Lafayette</li>
+            <li>Las Vegas</li>
+            <li>Los Angeles</li>
+          </ul>
+        </div>
+      </div>
     </section>
   </main>
 
