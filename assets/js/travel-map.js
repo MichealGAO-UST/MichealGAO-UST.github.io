@@ -19,13 +19,25 @@
     { name: "Beijing", lat: 39.9042, lng: 116.4074 },
     { name: "Gansu", lat: 36.0611, lng: 103.8343 },
     { name: "Qingdao", lat: 36.0671, lng: 120.3826 },
+    { name: "Hangzhou", lat: 30.2741, lng: 120.1551 },
+    { name: "Shenzhen", lat: 22.5431, lng: 114.0579 },
+    { name: "Guangzhou", lat: 23.1291, lng: 113.2644 },
+    { name: "Yantai", lat: 37.4638, lng: 121.4479 },
+    { name: "Anji", lat: 30.6382, lng: 119.6802 },
+    { name: "Xining", lat: 36.6171, lng: 101.7782 },
+    { name: "Zhenjiang", lat: 32.1878, lng: 119.4258 },
+    { name: "Changzhou", lat: 31.8107, lng: 119.974 },
+    { name: "Sanya", lat: 18.2528, lng: 109.5119 },
+    { name: "Wuzhishan", lat: 18.7751, lng: 109.5169 },
+    { name: "Haikou", lat: 20.044, lng: 110.1999 },
     { name: "Hong Kong", lat: 22.3193, lng: 114.1694 },
     { name: "Taipei", lat: 25.033, lng: 121.5654 },
     { name: "San Francisco", lat: 37.7749, lng: -122.4194 },
     { name: "Chicago", lat: 41.8781, lng: -87.6298 },
     { name: "West Lafayette", lat: 40.4259, lng: -86.9081 },
     { name: "Las Vegas", lat: 36.1699, lng: -115.1398 },
-    { name: "Los Angeles", lat: 34.0522, lng: -118.2437 }
+    { name: "Los Angeles", lat: 34.0522, lng: -118.2437 },
+    { name: "Arizona", lat: 34.3, lng: -111.7 }
   ];
 
   var FLAG_SVG =
